@@ -114,3 +114,40 @@ input::placeholder, textarea::placeholder { color: #aaa69d; }
   .dialog-image img { min-height: 260px; max-height: 380px; }
   .dialog-content { padding: 35px 25px; }
 }
+
+
+/* ART BY INA — readability update */
+:root {
+  --ink: #171612;
+  --muted: #3f3d37;
+  --line: #c9c5bb;
+}
+body { color: #171612; }
+.main-nav { font-size: 14px; font-weight: 500; }
+.wordmark { font-size: 17px; font-weight: 600; letter-spacing: .14em; }
+.wordmark span { color: #3f3d37; font-size: 11px; }
+.eyebrow { color: #87452f; font-size: 12px; font-weight: 600; }
+.hero-intro, .section-description, .commission-copy p:not(.eyebrow),
+.about-copy > p:not(.signature) { color: #3f3d37; font-size: 16px; line-height: 1.9; }
+.text-link, .button { font-size: 13px; font-weight: 600; }
+.intro-strip { color: #3f3d37; font-size: 11px; }
+.filter-button { color: #3f3d37; font-size: 13px; }
+.art-info h3 { color: #171612; font-size: 21px; }
+.art-info p { color: #3f3d37; font-size: 13px; }
+.art-price { color: #171612; font-size: 14px; font-weight: 600; }
+.art-status { color: #171612; font-size: 11px; font-weight: 600; }
+.inquiry-form label { color: #292720; font-size: 13px; font-weight: 600; }
+input, textarea { color: #171612; font-size: 15px; }
+input::placeholder, textarea::placeholder { color: #6b675e; }
+.form-note { color: #4a473f; font-size: 13px; }
+.contact-links a { color: #171612; font-size: 14px; font-weight: 500; }
+.site-footer p, .site-footer > a:last-child { color: #4a473f; font-size: 12px; }
+.dialog-meta { color: #4a473f; font-size: 12px; }
+.dialog-content > p:not(.eyebrow):not(.dialog-meta):not(.dialog-price):not(.form-note) { color: #3f3d37; font-size: 15px; line-height: 1.9; }
+.dialog-price { color: #171612; }
+@media (max-width: 760px) {
+  .main-nav { font-size: 14px; }
+  .hero-intro, .section-description, .commission-copy p:not(.eyebrow),
+  .about-copy > p:not(.signature) { font-size: 15px; }
+  .art-info h3 { font-size: 19px; }
+}

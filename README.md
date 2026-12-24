@@ -1,4 +1,4 @@
-# Art Gallery Website
+# Art by Ina — Art Gallery Website
 
 A responsive, custom-coded art portfolio and inquiry website designed for GitHub Pages.
 
