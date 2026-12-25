@@ -1,46 +1,30 @@
-# Art by Ina — Art Gallery Website
+# Art by Ina — Multi-page Gallery Website
 
-A responsive, custom-coded art portfolio and inquiry website designed for GitHub Pages.
+## Pages
+- `index.html`: homepage with up to three featured artworks and three commission examples.
+- `gallery.html`: complete masonry gallery with Available / Sold filters.
+- `artwork.html?id=...`: individual artwork detail and purchase inquiry.
+- `commissions.html`: commission portfolio, process, and inquiry form.
+- `about.html`: artist biography and placeholders.
+- `contact.html`: email and Instagram details.
 
-## Files
-- `index.html` — page structure and content
-- `style.css` — visual design and responsive styling
-- `script.js` — artwork data, gallery filters, purchase inquiry and commission form
-- `assets/` — place your own artwork images here
+## Customize
+Edit `js/artworks.js`:
+- Replace `artistEmail` and `instagramUrl`.
+- Edit artwork and commission records.
+- Set `featured: true` on the three items you want on the homepage.
+- Set artwork `status` to `available` or `sold`.
+- Replace sample image URLs with local files, e.g. `assets/artworks/painting-one.jpg`.
+- Replace bracketed placeholder copy on the HTML pages when the artist is ready.
 
-## Preview locally
-Open `index.html` in a browser. For a more reliable local preview, use VS Code's Live Server extension.
+## Inquiries and payments
+Purchase and commission inquiries open a pre-filled email. GitHub Pages is static, so this version does not store form submissions or accept uploads directly. Visitors can attach reference images to their email. The site does not collect payments; artist and buyer privately agree on GCash, Maya, QR Ph, bank transfer, and delivery terms.
 
-## Customize before publishing
+## Publish to the existing repository
+1. Extract the ZIP.
+2. Upload all contents to the root of `jaeron772/ArtByIna`, replacing the old files.
+3. Ensure `css/`, `js/`, and `assets/` folders are in the repository root.
+4. Keep GitHub Pages set to `main` and `/(root)` under Settings → Pages.
+5. Visit https://jaeron772.github.io/ArtByIna/ after deployment. Hard-refresh with Ctrl+Shift+R if needed.
 
-Open `script.js` and edit:
-- `artistEmail`
-- `instagramUrl`
-- the `artworks` array (title, category, medium, dimensions, price, status, image, description)
-
-Use `status: "available"` or `status: "sold"`.
-To use local images, put them in `assets/artworks/` and set the image field, for example:
-`image: "assets/artworks/my-painting.jpg"`
-
-Also update the artist name, introduction, About section, and page title in `index.html`.
-
-## Purchase and commission inquiries
-The current forms use `mailto:` links. When a visitor submits an inquiry, their email application opens with a prepared message addressed to the artist. This is a simple no-backend setup suitable for a first GitHub Pages version.
-
-The website does not collect payments or display payment credentials. The artist and buyer agree privately on GCash, Maya, QR Ph, bank transfer, delivery, and other terms.
-
-For inquiries to be submitted directly from the website without requiring the visitor's email app, connect a form service or backend later.
-
-## Publish with GitHub Pages
-1. Create a new GitHub repository, for example `art-gallery`.
-2. Upload the contents of this folder to the repository's root (make sure `index.html` is at the root).
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. Wait for GitHub Pages to publish the site. The URL will appear in the Pages settings.
-
-## Before sharing publicly
-- Replace all placeholder contact details.
-- Replace sample artwork and remote sample images with the artist's real images and descriptions.
-- Confirm prices, dimensions, availability, and delivery terms.
-- Test all inquiry links on desktop and mobile.
+Replace sample artwork photos and all contact placeholders before publicly launching.

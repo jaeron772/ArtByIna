@@ -1,0 +1,16 @@
+/* EDIT HERE: artist contact details, artwork entries, and commission examples.
+   featured:true controls the homepage previews (maximum three in each section).
+   status: "available" or "sold". Replace sample photos with real artwork images. */
+window.ART_BY_INA_CONFIG={artistEmail:"hello@example.com",instagramUrl:"https://www.instagram.com/yourusername/"};
+window.ART_BY_INA_ARTWORKS=[
+{id:"quiet-composition",title:"Quiet Composition",category:"Original painting",medium:"Acrylic on canvas",dimensions:"40 × 50 cm",price:"₱8,500",status:"available",featured:true,image:"https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1100&q=85",description:"[Add a description or story about this artwork here.]"},
+{id:"forms-in-stillness",title:"Forms in Stillness",category:"Mixed media",medium:"Mixed media on paper",dimensions:"30 × 40 cm",price:"₱5,200",status:"available",featured:true,image:"https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1100&q=85",description:"[Add a description or story about this artwork here.]"},
+{id:"a-place-to-return",title:"A Place to Return",category:"Original artwork",medium:"Oil on canvas",dimensions:"50 × 60 cm",price:"₱12,000",status:"sold",featured:true,image:"https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1100&q=85",description:"[Add a description or story about this artwork here.]"},
+{id:"soft-geometry",title:"Soft Geometry",category:"Original painting",medium:"Acrylic on canvas",dimensions:"35 × 45 cm",price:"₱6,800",status:"available",featured:false,image:"https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1100&q=85",description:"[Add a description or story about this artwork here.]"},
+{id:"fragments-of-light",title:"Fragments of Light",category:"Original artwork",medium:"Mixed media",dimensions:"40 × 40 cm",price:"₱7,500",status:"available",featured:false,image:"https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=1100&q=85",description:"[Add a description or story about this artwork here.]"},
+{id:"the-blue-hour",title:"The Blue Hour",category:"Original painting",medium:"Acrylic on canvas",dimensions:"30 × 30 cm",price:"₱4,500",status:"sold",featured:false,image:"https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?auto=format&fit=crop&w=1100&q=85",description:"[Add a description or story about this artwork here.]"}];
+window.ART_BY_INA_COMMISSIONS=[
+{id:"commission-one",title:"A Personal Portrait",medium:"Commissioned artwork",image:"https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?auto=format&fit=crop&w=1000&q=85",featured:true},
+{id:"commission-two",title:"A Study in Color",medium:"Custom artwork",image:"https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1000&q=85",featured:true},
+{id:"commission-three",title:"A Thoughtful Gift",medium:"Commissioned artwork",image:"https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1000&q=85",featured:true},
+{id:"commission-four",title:"An Original Keepsake",medium:"Custom artwork",image:"https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=1000&q=85",featured:false}];
